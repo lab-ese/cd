@@ -24,14 +24,14 @@ Include:
  * 
  * HOW TO COMPILE AND RUN:
  * 
- * Step 1: Generate C code
- *   Command: lex 09_replace_io.l
+ * Step 1: Generate C code from LEX file
+ *   Command: flex 09_replace_io.l
  * 
- * Step 2: Compile
- *   Command: gcc lex.yy.c -o io_replacer -ll
+ * Step 2: Compile the generated C code
+ *   Command: gcc lex.yy.c
  * 
- * Step 3: Run
- *   Command: ./io_replacer input.c output.c
+ * Step 3: Run the program
+ *   Command: ./a.exe input.c output.c
  * 
  * EXAMPLE:
  *   $ echo "printf(\"Hello\");" > input.c

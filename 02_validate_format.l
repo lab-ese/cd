@@ -23,13 +23,13 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate C code from LEX file
- *   Command: lex 02_validate_format.l
+ *   Command: flex 02_validate_format.l
  * 
  * Step 2: Compile the generated C code
- *   Command: gcc lex.yy.c -o validator -ll
+ *   Command: gcc lex.yy.c
  * 
  * Step 3: Run the program
- *   Command: ./validator
+ *   Command: ./a.exe
  *   (Type input and press Ctrl+D to end, or pipe a file)
  * 
  * EXAMPLE:

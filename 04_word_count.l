@@ -24,12 +24,13 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate C code from LEX file
- *   Command: lex 04_word_count.l
- *   (This creates lex.yy.c file)
+ *   Command: flex 04_word_count.l
  * 
  * Step 2: Compile the generated C code
- *   Command: gcc lex.yy.c -o wordcount -ll
- *   OR if -ll doesn't work, use: gcc lex.yy.c -o wordcount -lfl
+ *   Command: gcc lex.yy.c
+ * 
+ * Step 3: Run the program
+ *   Command: ./a.exe input.txt-lfl
  *   (This creates executable named 'wordcount')
  * 
  * Step 3: Run the program with filename as argument

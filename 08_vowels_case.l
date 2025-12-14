@@ -24,14 +24,14 @@ Include:
  * 
  * HOW TO COMPILE AND RUN:
  * 
- * Step 1: Generate C code
- *   Command: lex 08_vowels_case.l
+ * Step 1: Generate C code from LEX file
+ *   Command: flex 08_vowels_case.l
  * 
- * Step 2: Compile
- *   Command: gcc lex.yy.c -o text_processor -ll
+ * Step 2: Compile the generated C code
+ *   Command: gcc lex.yy.c
  * 
- * Step 3: Run
- *   Command: ./text_processor input.txt output.txt
+ * Step 3: Run the program
+ *   Command: ./a.exe input.txt output.txt
  * 
  * EXAMPLE:
  *   $ echo "HELLO World" > input.txt

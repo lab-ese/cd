@@ -23,16 +23,16 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate YACC C code
- *   Command: yacc -d 13_calc_expr.y
+ *   Command: bison -d 13_calc_expr.y
  * 
  * Step 2: Generate LEX C code
- *   Command: lex 13_calc_expr.l
+ *   Command: flex 13_calc_expr.l
  * 
  * Step 3: Compile
- *   Command: gcc lex.yy.c y.tab.c -o calc -ll
+ *   Command: gcc lex.yy.c 13_calc_expr.tab.c
  * 
  * Step 4: Run
- *   Command: ./calc
+ *   Command: ./a.exe
  *   (Enter expression like 3+5*2)
  */
 

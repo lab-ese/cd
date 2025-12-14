@@ -27,13 +27,13 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate C code from LEX file
- *   Command: lex 03_english_subset.l
+ *   Command: flex 03_english_subset.l
  * 
  * Step 2: Compile the generated C code
- *   Command: gcc lex.yy.c -o english_lex -ll
+ *   Command: gcc lex.yy.c
  * 
- * Step 3: Run the program with filename as argument
- *   Command: ./english_lex input.txt
+ * Step 3: Run the program
+ *   Command: ./a.exe input.txt
  * 
  * EXAMPLE:
  *   $ echo "he runs fast" > input.txt

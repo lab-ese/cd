@@ -23,14 +23,14 @@ Include:
  * 
  * HOW TO COMPILE AND RUN:
  * 
- * Step 1: Generate C code
- *   Command: lex 07_verbs_nouns.l
+ * Step 1: Generate C code from LEX file
+ *   Command: flex 07_verbs_nouns.l
  * 
- * Step 2: Compile
- *   Command: gcc lex.yy.c -o pos_counter -ll
+ * Step 2: Compile the generated C code
+ *   Command: gcc lex.yy.c
  * 
- * Step 3: Run
- *   Command: ./pos_counter input.txt
+ * Step 3: Run the program
+ *   Command: ./a.exe input.txt
  * 
  * EXAMPLE:
  *   $ echo "The cat runs fast" > input.txt

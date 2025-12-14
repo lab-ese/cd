@@ -26,14 +26,14 @@ Include:
  * 
  * HOW TO COMPILE AND RUN:
  * 
- * Step 1: Generate C code
- *   Command: lex 06_comments.l
+ * Step 1: Generate C code from LEX file
+ *   Command: flex 06_comments.l
  * 
- * Step 2: Compile
- *   Command: gcc lex.yy.c -o comment_filter -ll
+ * Step 2: Compile the generated C code
+ *   Command: gcc lex.yy.c
  * 
- * Step 3: Run
- *   Command: ./comment_filter input.c output.c
+ * Step 3: Run the program
+ *   Command: ./a.exe input.c output.c
  * 
  * EXAMPLE:
  *   $ echo "// comment" > test.c

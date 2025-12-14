@@ -23,16 +23,16 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate YACC C code
- *   Command: yacc -d 11_sql_select.y
+ *   Command: bison -d 11_sql_select.y
  * 
  * Step 2: Generate LEX C code
- *   Command: lex 11_sql_select.l
+ *   Command: flex 11_sql_select.l
  * 
  * Step 3: Compile
- *   Command: gcc lex.yy.c y.tab.c -o sql_parser -ll
+ *   Command: gcc lex.yy.c 11_sql_select.tab.c
  * 
  * Step 4: Run
- *   Command: ./sql_parser
+ *   Command: ./a.exe
  * 
  * EXAMPLE:
  *   $ ./sql_parser

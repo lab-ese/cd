@@ -25,13 +25,13 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate C code from LEX file
- *   Command: lex 01_c_subset.l
+ *   Command: flex 01_c_subset.l
  * 
  * Step 2: Compile the generated C code
- *   Command: gcc lex.yy.c -o c_lex -ll
+ *   Command: gcc lex.yy.c
  * 
  * Step 3: Run the program
- *   Command: ./c_lex input.c
+ *   Command: ./a.exe input.c
  * 
  * EXAMPLE:
  *   $ echo "int main() { int a = 10; }" > test.c

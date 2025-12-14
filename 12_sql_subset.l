@@ -24,14 +24,14 @@ Include:
  * 
  * HOW TO COMPILE AND RUN:
  * 
- * Step 1: Generate C code
- *   Command: lex 12_sql_subset.l
+ * Step 1: Generate C code from LEX file
+ *   Command: flex 12_sql_subset.l
  * 
- * Step 2: Compile
- *   Command: gcc lex.yy.c -o sql_lex -ll
+ * Step 2: Compile the generated C code
+ *   Command: gcc lex.yy.c
  * 
- * Step 3: Run
- *   Command: ./sql_lex input.sql
+ * Step 3: Run the program
+ *   Command: ./a.exe input.sql
  * 
  * EXAMPLE:
  *   $ echo "SELECT * FROM users;" > input.sql

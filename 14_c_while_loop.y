@@ -23,16 +23,16 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate YACC C code
- *   Command: yacc -d 14_c_while_loop.y
+ *   Command: bison -d 14_c_while_loop.y
  * 
  * Step 2: Generate LEX C code
- *   Command: lex 14_c_while_loop.l
+ *   Command: flex 14_c_while_loop.l
  * 
  * Step 3: Compile
- *   Command: gcc lex.yy.c y.tab.c -o while_parser -ll
+ *   Command: gcc lex.yy.c 14_c_while_loop.tab.c
  * 
  * Step 4: Run
- *   Command: ./while_parser
+ *   Command: ./a.exe
  *   (Enter while loop)
  * 
  * EXAMPLE:

@@ -23,22 +23,20 @@ Include:
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate YACC C code
- *   Command: yacc -d 05_c_for_loop.y
- *   (Creates y.tab.c and y.tab.h)
+ *   Command: bison -d 05_c_for_loop.y
  * 
  * Step 2: Generate LEX C code
- *   Command: lex 05_c_for_loop.l
- *   (Creates lex.yy.c)
+ *   Command: flex 05_c_for_loop.l
  * 
- * Step 3: Compile both
- *   Command: gcc lex.yy.c y.tab.c -o for_parser -ll
+ * Step 3: Compile
+ *   Command: gcc lex.yy.c 05_c_for_loop.tab.c
  * 
  * Step 4: Run
- *   Command: ./for_parser
+ *   Command: ./a.exe
  *   (Enter a for loop and press Ctrl+D or Ctrl+Z to check)
  * 
  * EXAMPLE:
- *   $ ./for_parser
+ *   $ ./a.exe
  *   for(i=0;i<10;i++)
  *   Valid for loop Syntax
  */
