@@ -1,0 +1,5 @@
+9988776655
+test@example.com
+12/12/2024
+invalid_email
+123

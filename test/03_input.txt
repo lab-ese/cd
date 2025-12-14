@@ -1,0 +1,2 @@
+The cat runs fast.
+He is happy.
