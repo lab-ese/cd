@@ -282,44 +282,32 @@ static void yy_fatal_error YY_PROTO(( yyconst char msg[] ));
 	*yy_cp = '\0'; \
 	yy_c_buf_p = yy_cp;
 
-#define YY_NUM_RULES 11
-#define YY_END_OF_BUFFER 12
-static yyconst short int yy_accept[148] =
+#define YY_NUM_RULES 6
+#define YY_END_OF_BUFFER 7
+static yyconst short int yy_accept[37] =
     {   0,
-        0,    0,   12,   10,    7,    7,    2,   10,    2,    2,
-        3,    2,    2,    2,    2,    5,    2,    2,    2,    4,
-        2,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    2,    2,    0,    6,
-        0,    8,    0,    5,    4,    4,    4,    4,    4,    4,
-        4,    1,    4,    4,    4,    4,    4,    4,    1,    4,
-        4,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-        0,    0,    8,    5,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-
-        4,    9,    4,    4,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    4,    4,    4,    4,
-        4,    4,    4,    4,    4,    4,    0
+        0,    0,    7,    5,    4,    5,    5,    5,    5,    0,
+        0,    0,    0,    0,    0,    0,    0,    0,    0,    0,
+        0,    0,    0,    2,    0,    0,    2,    0,    0,    0,
+        0,    0,    0,    3,    1,    0
     } ;
 
 static yyconst int yy_ec[256] =
     {   0,
-        1,    1,    1,    1,    1,    1,    1,    1,    2,    3,
+        1,    1,    1,    1,    1,    1,    1,    1,    1,    2,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    2,    4,    5,    1,    1,    6,    7,    1,    8,
-        9,   10,   11,   12,   13,   14,   15,   16,   16,   16,
-       16,   16,   16,   16,   16,   16,   16,    1,   17,   18,
-       19,   20,    1,    1,   21,   21,   21,   21,   21,   21,
-       21,   21,   21,   21,   21,   21,   21,   21,   21,   21,
-       21,   21,   21,   21,   21,   21,   21,   21,   21,   21,
-       22,    1,   23,   24,   21,    1,   25,   26,   27,   28,
+        1,    1,    1,    1,    1,    1,    3,    1,    1,    1,
+        1,    1,    3,    1,    4,    5,    6,    7,    8,    9,
+       10,   11,   11,   12,   12,   12,   12,    1,    1,    1,
+        1,    1,    1,   13,   14,   14,   14,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+        1,    1,    1,    1,    3,    1,   14,   14,   14,   14,
 
-       29,   30,   31,   32,   33,   21,   34,   35,   36,   37,
-       38,   39,   21,   40,   41,   42,   43,   44,   45,   46,
-       47,   48,   49,   50,   51,   52,    1,    1,    1,    1,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+       14,   14,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
@@ -336,122 +324,76 @@ static yyconst int yy_ec[256] =
         1,    1,    1,    1,    1
     } ;
 
-static yyconst int yy_meta[53] =
+static yyconst int yy_meta[15] =
     {   0,
-        1,    1,    2,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    3,    1,    1,    1,    1,
-        3,    1,    1,    1,    3,    3,    3,    3,    3,    3,
-        3,    3,    3,    3,    3,    3,    3,    3,    3,    3,
-        3,    3,    3,    3,    3,    3,    3,    3,    1,    1,
-        1,    1
+        1,    1,    2,    3,    3,    1,    4,    5,    5,    6,
+        6,    6,    2,    3
     } ;
 
-static yyconst short int yy_base[152] =
+static yyconst short int yy_base[45] =
     {   0,
-        0,    0,  217,  218,  218,  218,  197,  210,  195,  206,
-      218,  193,   42,   41,   47,   42,   45,  192,   48,    0,
-      218,  167,  169,   40,   41,   34,   38,  170,   44,  169,
-      177,   50,  158,  167,  165,  170,  151,  218,  195,  218,
-      189,    0,  182,   61,    0,  155,  167,  154,  169,  156,
-      162,  148,  149,  146,  146,  149,  146,  143,    0,  142,
-      146,   54,  144,   53,   62,  148,  141,   53,   55,  146,
-      168,   83,    0,  161,  138,  150,  145,  133,   58,  147,
-      145,  141,  133,  139,  142,  128,  134,  131,  120,  122,
-      124,  131,  117,  115,  115,  127,  117,  121,  125,  127,
-
-      116,  218,  116,  107,  115,  104,  111,  105,  102,  102,
-      102,   99,  111,  101,  105,  110,  109,  107,   97,  102,
-       90,  102,   93,   94,   99,   90,   84,   88,   96,   93,
-       95,   79,   88,   90,   81,   84,   73,   73,   85,   83,
-       83,   75,   68,   51,   61,   30,  218,  102,   52,  105,
-      108
+        0,    0,  134,  168,  168,  109,   12,   20,   31,   97,
+        0,   24,   43,   93,   24,   55,   56,    0,    0,   68,
+       72,   68,   80,   35,    0,   92,   15,    0,  104,    0,
+      116,    0,  128,  168,    5,  168,  141,  145,  147,  150,
+      152,  155,  158,  161
     } ;
 
-static yyconst short int yy_def[152] =
+static yyconst short int yy_def[45] =
     {   0,
-      147,    1,  147,  147,  147,  147,  147,  148,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  149,
-      147,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  147,  147,  148,  147,
-      150,  151,  147,  147,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      150,  150,  151,  147,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-
-      149,  147,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,  149,  149,  149,  149,
-      149,  149,  149,  149,  149,  149,    0,  147,  147,  147,
-      147
+       36,    1,   36,   36,   36,   37,   36,   37,   36,   37,
+       38,   37,   36,   38,   36,   36,   38,   39,   40,   36,
+       17,   36,   36,   17,   41,   36,   17,   42,   36,   43,
+       36,   44,   36,   36,   37,    0,   36,   36,   36,   36,
+       36,   36,   36,   36
     } ;
 
-static yyconst short int yy_nxt[271] =
+static yyconst short int yy_nxt[183] =
     {   0,
-        4,    5,    6,    7,    8,    9,   10,   11,   11,   12,
-       13,   11,   14,   11,   15,   16,   11,   17,   18,   19,
-       20,   11,   11,   21,   22,   23,   24,   25,   26,   27,
-       28,   20,   29,   20,   30,   20,   20,   20,   20,   31,
-       32,   33,   34,   35,   36,   20,   20,   20,   11,   37,
-       11,   21,   38,   38,   45,   43,   41,   44,   59,   38,
-       38,   42,   38,   38,   48,   38,   38,   38,   53,   51,
-       54,   49,   56,   59,   43,   57,   44,   50,   52,   55,
-       60,   63,   64,   91,   88,   97,   93,   99,   59,  100,
-       59,   65,   72,   98,   66,   89,   59,  102,  104,  105,
+        4,    5,    6,    6,    6,    4,    7,    7,    7,    8,
+        6,    9,    4,    6,   10,   10,   10,   11,   12,   12,
+       12,   12,   12,   12,   11,   10,   12,   12,   27,   15,
+       18,   19,   11,   10,   10,   10,   11,   13,   13,   13,
+       13,   13,   13,   11,   10,   10,   10,   10,   27,   16,
+       16,   16,   16,   16,   16,   11,   10,   10,   10,   10,
+       17,   20,   20,   20,   20,   20,   20,   11,   10,   21,
+       10,   10,   10,   25,   23,   23,   23,   23,   23,   23,
+       11,   10,   10,   10,   10,   24,   26,   26,   26,   26,
+       26,   26,   11,   10,   10,   10,   10,   17,   29,   29,
 
-       92,   94,   39,   39,   39,   71,   71,   71,   73,  146,
-       73,  145,   59,  144,   59,  143,  142,  141,  140,   59,
-       59,   59,   59,   59,   59,  139,   59,   59,  138,  137,
-       59,  136,  135,   59,  134,  133,  132,  131,  130,  129,
-       59,  128,  127,   59,  126,  125,  124,  123,   59,   59,
-      122,  121,   59,  120,  119,  118,  117,  116,  115,  114,
-      113,  112,  111,  110,   59,   59,  109,  108,   59,   59,
-      107,  106,   59,   59,  103,   59,   74,   72,  101,   96,
-       95,   90,   87,   59,   86,   59,   85,   84,   83,   82,
-       81,   80,   79,   78,   77,   76,   75,   74,   72,   40,
-
-       38,   70,   69,   68,   67,   62,   61,   58,   47,   46,
-       38,   38,   38,   38,   40,   38,  147,    3,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147
+       29,   29,   29,   29,   11,   10,   10,   10,   10,   11,
+       31,   31,   31,   31,   31,   31,   11,   10,   10,   10,
+       10,   11,   33,   33,   33,   33,   33,   33,   11,   10,
+       10,   10,   10,   36,   35,   35,   35,   35,   35,   35,
+       11,   10,   10,   10,   10,   10,   10,   14,   14,   14,
+       14,   22,   22,   22,   22,   28,   28,   28,   30,   30,
+       30,   32,   32,   32,   34,   34,   34,    3,   36,   36,
+       36,   36,   36,   36,   36,   36,   36,   36,   36,   36,
+       36,   36
     } ;
 
-static yyconst short int yy_chk[271] =
+static yyconst short int yy_chk[183] =
     {   0,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,   13,   14,  149,   16,   15,   16,  146,   14,
-       13,   15,   17,   17,   24,   15,   19,   19,   26,   25,
-       26,   24,   27,   29,   44,   27,   44,   24,   25,   26,
-       29,   32,   32,   64,   62,   68,   65,   69,  145,   69,
-      144,   32,   72,   68,   32,   62,  143,   72,   79,   79,
+        1,    1,    1,    1,    7,    7,    7,   35,    7,    7,
+        7,    7,    7,    7,    7,    7,    8,    8,   27,   12,
+       15,   15,    8,    9,    9,    9,   12,    9,    9,    9,
+        9,    9,    9,    9,    9,   13,   13,   13,   24,   13,
+       13,   13,   13,   13,   13,   13,   13,   16,   16,   16,
+       17,   16,   16,   16,   16,   16,   16,   16,   16,   17,
+       20,   20,   20,   22,   20,   20,   20,   20,   20,   20,
+       20,   20,   23,   23,   23,   21,   23,   23,   23,   23,
+       23,   23,   23,   23,   26,   26,   26,   14,   26,   26,
 
-       64,   65,  148,  148,  148,  150,  150,  150,  151,  142,
-      151,  141,  140,  139,  138,  137,  136,  135,  134,  133,
-      132,  131,  130,  129,  128,  127,  126,  125,  124,  123,
-      122,  121,  120,  119,  118,  117,  116,  115,  114,  113,
-      112,  111,  110,  109,  108,  107,  106,  105,  104,  103,
-      101,  100,   99,   98,   97,   96,   95,   94,   93,   92,
-       91,   90,   89,   88,   87,   86,   85,   84,   83,   82,
-       81,   80,   78,   77,   76,   75,   74,   71,   70,   67,
-       66,   63,   61,   60,   58,   57,   56,   55,   54,   53,
-       52,   51,   50,   49,   48,   47,   46,   43,   41,   39,
-
-       37,   36,   35,   34,   33,   31,   30,   28,   23,   22,
-       18,   12,   10,    9,    8,    7,    3,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147,
-      147,  147,  147,  147,  147,  147,  147,  147,  147,  147
+       26,   26,   26,   26,   26,   26,   29,   29,   29,   10,
+       29,   29,   29,   29,   29,   29,   29,   29,   31,   31,
+       31,    6,   31,   31,   31,   31,   31,   31,   31,   31,
+       33,   33,   33,    3,   33,   33,   33,   33,   33,   33,
+       33,   33,   37,   37,   37,   37,   37,   38,   38,   38,
+       38,   39,   39,   40,   40,   41,   41,   41,   42,   42,
+       42,   43,   43,   43,   44,   44,   44,   36,   36,   36,
+       36,   36,   36,   36,   36,   36,   36,   36,   36,   36,
+       36,   36
     } ;
 
 static yy_state_type yy_last_accepting_state;
@@ -465,20 +407,18 @@ static char *yy_last_accepting_cpos;
 #define YY_MORE_ADJ 0
 #define YY_RESTORE_YY_MORE_OFFSET
 char *yytext;
-#line 1 "01_c_subset.l"
+#line 1 ".\\02_validate_format.l"
 #define INITIAL 0
 /*
-Implement lexical analyzer for subset of C language using LEX.
+Design and implement a lexical analyzer using LEX for validating structured input formats.
 
 Requirements:
-- Identify Keywords (int, float, char, etc.)
-- Identify Identifiers
-- Identify Constants/Numbers
-- Identify Operators
-- Identify Punctuation/Separators
+- Validate Mobile Numbers (10 digits)
+- Validate Email Addresses
+- Validate Dates (DD/MM/YYYY)
 
-Input: A C source code snippet
-Output: Token types and values
+Input: Strings containing structured data
+Output: Validation status (Valid/Invalid) and Type
 
 Include:
 1. All compilation commands as inline comments at the top
@@ -488,27 +428,28 @@ Include:
 5. Example usage in comments
 */
 /*
- * LEXICAL ANALYZER FOR SUBSET OF C
+ * STRUCTURED INPUT VALIDATOR
  * 
  * HOW TO COMPILE AND RUN:
  * 
  * Step 1: Generate C code from LEX file
- *   Command: flex 01_c_subset.l
+ *   Command: flex 02_validate_format.l
  * 
  * Step 2: Compile the generated C code
- *   Command: gcc lex.yy.c -o c_lex -ll
+ *   Command: gcc lex.yy.c
  * 
  * Step 3: Run the program
- *   Command: ./c_lex input.c
+ *   Command: ./a.exe
+ *   (Type input and press Ctrl+D to end, or pipe a file)
  * 
  * EXAMPLE:
- *   $ echo "int main() { int a = 10; }" > test.c
- *   $ ./c_lex test.c
+ *   $ echo "test@example.com" | ./validator
+ *   $ echo "9876543210" | ./validator
  */
-#line 42 "01_c_subset.l"
+#line 41 ".\\02_validate_format.l"
 #include <stdio.h>
-/* Declarations */
-#line 512 "lex.yy.c"
+/* Definitions */
+#line 453 "lex.yy.c"
 
 /* Macros after this point can all be overridden by user definitions in
  * section 1.
@@ -659,11 +600,10 @@ YY_DECL
 	register char *yy_cp, *yy_bp;
 	register int yy_act;
 
-#line 52 "01_c_subset.l"
+#line 50 ".\\02_validate_format.l"
 
 
-    /* Keywords */
-#line 667 "lex.yy.c"
+#line 607 "lex.yy.c"
 
 	if ( yy_init )
 		{
@@ -714,13 +654,13 @@ yy_match:
 			while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 				{
 				yy_current_state = (int) yy_def[yy_current_state];
-				if ( yy_current_state >= 148 )
+				if ( yy_current_state >= 37 )
 					yy_c = yy_meta[(unsigned int) yy_c];
 				}
 			yy_current_state = yy_nxt[yy_base[yy_current_state] + (unsigned int) yy_c];
 			++yy_cp;
 			}
-		while ( yy_base[yy_current_state] != 218 );
+		while ( yy_base[yy_current_state] != 168 );
 
 yy_find_action:
 		yy_act = yy_accept[yy_current_state];
@@ -748,68 +688,35 @@ do_action:	/* This label is used only to access EOF actions. */
 
 case 1:
 YY_RULE_SETUP
-#line 55 "01_c_subset.l"
-{ printf("KEYWORD: %s\n", yytext); }
+#line 52 ".\\02_validate_format.l"
+{ printf("VALID MOBILE: %s\n", yytext); }
 	YY_BREAK
-/* Operators */
 case 2:
 YY_RULE_SETUP
-#line 58 "01_c_subset.l"
-{ printf("OPERATOR: %s\n", yytext); }
+#line 53 ".\\02_validate_format.l"
+{ printf("VALID EMAIL: %s\n", yytext); }
 	YY_BREAK
-/* Separators */
 case 3:
 YY_RULE_SETUP
-#line 61 "01_c_subset.l"
-{ printf("SEPARATOR: %s\n", yytext); }
+#line 54 ".\\02_validate_format.l"
+{ printf("VALID DATE: %s\n", yytext); }
 	YY_BREAK
-/* Identifiers */
 case 4:
 YY_RULE_SETUP
-#line 64 "01_c_subset.l"
-{ printf("IDENTIFIER: %s\n", yytext); }
+#line 55 ".\\02_validate_format.l"
+{ /* Ignore newlines */ }
 	YY_BREAK
-/* Constants */
 case 5:
 YY_RULE_SETUP
-#line 67 "01_c_subset.l"
-{ printf("CONSTANT: %s\n", yytext); }
+#line 56 ".\\02_validate_format.l"
+{ printf("INVALID FORMAT: %s\n", yytext); }
 	YY_BREAK
-/* String Literals */
 case 6:
 YY_RULE_SETUP
-#line 70 "01_c_subset.l"
-{ printf("STRING_LITERAL: %s\n", yytext); }
-	YY_BREAK
-/* Whitespace */
-case 7:
-YY_RULE_SETUP
-#line 73 "01_c_subset.l"
-{ /* Ignore whitespace */ }
-	YY_BREAK
-/* Comments */
-case 8:
-YY_RULE_SETUP
-#line 76 "01_c_subset.l"
-{ /* Ignore single line comments */ }
-	YY_BREAK
-case 9:
-YY_RULE_SETUP
-#line 77 "01_c_subset.l"
-{ /* Ignore multi line comments */ }
-	YY_BREAK
-/* Errors */
-case 10:
-YY_RULE_SETUP
-#line 80 "01_c_subset.l"
-{ printf("UNKNOWN_TOKEN: %s\n", yytext); }
-	YY_BREAK
-case 11:
-YY_RULE_SETUP
-#line 82 "01_c_subset.l"
+#line 58 ".\\02_validate_format.l"
 ECHO;
 	YY_BREAK
-#line 813 "lex.yy.c"
+#line 720 "lex.yy.c"
 case YY_STATE_EOF(INITIAL):
 	yyterminate();
 
@@ -1101,7 +1008,7 @@ static yy_state_type yy_get_previous_state()
 		while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 			{
 			yy_current_state = (int) yy_def[yy_current_state];
-			if ( yy_current_state >= 148 )
+			if ( yy_current_state >= 37 )
 				yy_c = yy_meta[(unsigned int) yy_c];
 			}
 		yy_current_state = yy_nxt[yy_base[yy_current_state] + (unsigned int) yy_c];
@@ -1136,11 +1043,11 @@ yy_state_type yy_current_state;
 	while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 		{
 		yy_current_state = (int) yy_def[yy_current_state];
-		if ( yy_current_state >= 148 )
+		if ( yy_current_state >= 37 )
 			yy_c = yy_meta[(unsigned int) yy_c];
 		}
 	yy_current_state = yy_nxt[yy_base[yy_current_state] + (unsigned int) yy_c];
-	yy_is_jam = (yy_current_state == 147);
+	yy_is_jam = (yy_current_state == 36);
 
 	return yy_is_jam ? 0 : yy_current_state;
 	}
@@ -1695,23 +1602,15 @@ int main()
 	return 0;
 	}
 #endif
-#line 82 "01_c_subset.l"
+#line 58 ".\\02_validate_format.l"
 
 
 int yywrap() {
     return 1;
 }
 
-int main(int argc, char **argv) {
-    if (argc > 1) {
-        FILE *file = fopen(argv[1], "r");
-        if (!file) {
-            perror("Error opening file");
-            return 1;
-        }
-        yyin = file;
-    }
-    
+int main() {
+    printf("Enter Mobile Number, Email, or Date (DD/MM/YYYY):\n");
     yylex();
     return 0;
 }
